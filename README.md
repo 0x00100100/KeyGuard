@@ -6,7 +6,7 @@
 
 ## Screenshot
 
-![KeyGuard Tooltip](screenshots/tooltip.png)
+![KeyGuard Tooltip](Screenshots/tooltip.png)
 
 ## Features
 
@@ -46,7 +46,7 @@ KeyGuard preserves common Windows editing shortcuts.
   
 ## Requirements
 
-### Exwcutable
+### Executable
 - Windows 10/11
 -
 ### Script
